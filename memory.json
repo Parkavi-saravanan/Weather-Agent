@@ -1,0 +1,10 @@
+[
+  {
+    "role": "user",
+    "content": "chennai"
+  },
+  {
+    "role": "assistant",
+    "content": "\n\ud83d\udccd Chennai, IN\n\n\ud83c\udf21 Temperature: 30.91\u00b0C\n\ud83e\udd17 Feels Like: 37.91\u00b0C\n\ud83d\udca7 Humidity: 80%\n\ud83c\udf24 Condition: Broken Clouds\n\ud83d\udca8 Wind Speed: 2.24 m/s\n"
+  }
+]
